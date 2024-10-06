@@ -1,5 +1,3 @@
-[ IN PROGRESS ]
-
 # Overview
 
 If Astro is meant to eventually collect and arbitrate YouTube user data for bot identification, it would be prudent to first identify what information is available via the YouTube Data API.
@@ -30,7 +28,7 @@ I'm curious about how these channel attributes might differ between bot and non-
 
 This strategy is still very early in development.
 
-I've recently become interested in the concept of "data embedding". It seems to be strongly associated with machine learning techniques as a means to simplify complex datasets into something more amenable to the performance demands of modern machine learning infrastructure (i.e. numerical data). The idea of encoding text into numerical representations doesn't seem novel, but representing this data as a _vector_ in a multidimensional space seems promising for the identification of bot accounts.
+I've recently become interested in the concept of "[data embedding](https://developers.google.com/machine-learning/crash-course/embeddings)". It seems to be strongly associated with machine learning techniques as a means to simplify complex datasets into something more amenable to the performance demands of modern ML infrastructure (i.e. numerical data). The idea of encoding text into numerical representations isn't novel, but representing this data as a _vector_ in a multidimensional space seems promising for the identification of bot accounts.
 
 My theory is that if I can gather a sufficient amount of data from each YouTube channel (big 'if' there), I may be able to represent the data from each channel as a vector, and in so doing provide a means to associate common 'types' of channels. If the collected data is sufficient, I may for example see that suspected bot channels are represented as vectors of similar magnitude which point in similar directions.
 
