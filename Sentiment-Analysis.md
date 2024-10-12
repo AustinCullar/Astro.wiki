@@ -1,6 +1,6 @@
 # Overview
 
-Astro utilizes sentiment analysis in order to evaluate the positive/negative nature of each comment. This is currently accomplished through the use of python's `nltk` (Natural Language Toolkit) module, which leverages [SentiWordNet](https://github.com/aesuli/SentiWordNet).
+Astro utilizes sentiment analysis in order to evaluate the positive/negative nature of each comment. This is currently accomplished through the use of python's `nltk` (Natural Language Toolkit) module, which leverages [SentiWordNet](https://github.com/aesuli/SentiWordNet). The code in sentiment.py was partly informed by an [article](https://medium.com/@nidhikayadav/sentiment-analysis-with-python-sentiwordnet-fd07ffc557) written by "AI & Tech by Nidhika, PhD".
 
 # How it works
 
