@@ -37,3 +37,8 @@ Some online reading indicated that this may be because the mysterious 6 missing 
 - YouTube moderation
     - The comment was detected/flagged by YouTube's automated moderation service, restricting visibility of the comment.
     - If the video's author has blocked the user attempting to comment, it seems said comment would still be included in the overall count, but its visibility is restricted.
+
+Interestingly, not only can the `commentCount` report more comments than are actually visible, it can apparently return _less_ as well:
+<img width="732" alt="Screenshot 2024-10-15 at 5 44 19 PM" src="https://github.com/user-attachments/assets/ff737e94-078d-4a2a-b485-13197cd3b334">
+
+The output above indicates that I've downloaded 198 comments from the video and analyzed the sentiment of 199 comments. TODO.
