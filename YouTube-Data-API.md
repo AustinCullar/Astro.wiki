@@ -39,6 +39,7 @@ Some online reading indicated that this may be because the mysterious 6 missing 
     - If the video's author has blocked the user attempting to comment, it seems said comment would still be included in the overall count, but its visibility is restricted.
 
 Interestingly, not only can the `commentCount` report more comments than are actually visible, it can apparently return _less_ as well:
+
 <img width="732" alt="Screenshot 2024-10-15 at 5 44 19 PM" src="https://github.com/user-attachments/assets/ff737e94-078d-4a2a-b485-13197cd3b334">
 
 The output above indicates that the video metadata reported by YouTube says there are 198 comments, but I analyzed the sentiment of 199 comments. Looking at the comment section on the webpage, I can see the video author pinned their own comment at the top (which was a discount advertisement). Based on this, I suspect that the `commentCount` does not include comments from the video author, themselves.
