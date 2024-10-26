@@ -11,11 +11,11 @@ The goal of this data collection is ultimately to visually represent various dat
 * How does comment sentiment change over time?
 * How does changing the video title/thumbnail affect engagement (difference in view/comment count)?
 
-# Releases
+# Milestones
 
-I plan to create a release once certain milestones are met. As of now, here are the goals for future releases:
+As of now, here are the milestones I'd like to hit:
 
-## Astro 1.0
+## Astro 1.0 [COMPLETE]
 
 * Tool should collect the following data when provided a YouTube video URL
     * Comments, including replies
@@ -28,12 +28,14 @@ I plan to create a release once certain milestones are met. As of now, here are 
     * Unit tests for all files (`pytest`)
     * Lint tests (`flake8`)
     * Test coverage report
-* Setup instructions established in README and Wiki
+* Setup instructions established in README
 
 ## Astro 2.0
 * Tool should collect video data such as
     * Like count (with a timestamp for tracking changes)
     * Comment count (with a timestamp for tracking changes)
     * Thumbnail changes, if any
+* Tool should collect user information from the comments
+    * This may be used in bot identification
 * Tool should be able to display data in visual/graph form
     * Maybe an interactive mode to specify which data to model
